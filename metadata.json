@@ -1,0 +1,8 @@
+{
+  "name": "AdmitTrack",
+  "description": "A minimalist, dark-mode university application manager with comprehensive university search, program intelligence, acceptance rates, deadline tracking, and document checklist pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
